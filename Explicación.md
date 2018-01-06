@@ -19,5 +19,5 @@ Una vez que ya tengo todo el nombre corregido, cierro la cadena añadiendo un '\
 
 Para finalizar, como ya no necesito el fichero donde tenía un listado con los archivos de la ruta especificada, borro el fichero listado.txt .
 
-_**Disclaimer tardío**_: Obviamente está mal descargar temas de Soundcloud sin el consentimiento de los dueños, no incito a que la gente se sume al carro pero para los que lo hagan y conozcan lo tedioso que es estar media hora corrigiendo nombres esta es una solución.
-Personalmente opino que si se cuenta con el dinero suficiente para permitirse comprar canciones esta debería ser la única opción, pero por desgracia el mundo no es justo y la música es uno de los pocos placeres anestésicos al alcance de casi todos.
+_**Disclaimer tardío**_: Obviamente está mal descargar temas de Soundcloud sin el consentimiento de los dueños, no incito a que la gente se sume al carro pero para los que lo hagan y conozcan lo tedioso que es estar media hora corrigiendo nombres ésta es una solución.
+Personalmente opino que si se cuenta con el dinero suficiente para permitirse comprar canciones ésta debería ser la única opción, pero por desgracia el mundo no es justo y la música es uno de los pocos placeres anestésicos al alcance de casi todos.
